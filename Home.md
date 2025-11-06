@@ -18,16 +18,16 @@ Testes organizados por User Story, com condições e resultados esperados:
 ### 🔹 [Testes Exploratórios](Testes-Exploratorios)
 Missões de teste usando heurísticas VADER, executadas via Postman:
 
-### 🔹 [Testes Não-Funcionais](Testes/NaoFuncionais)
+### 🔹 [Testes Não-Funcionais](Testes-NaoFuncionais)
 Testes de desempenho, segurança, usabilidade e confiabilidade.
 
-### 🔹 [Testes Automatizados](Testes/Automatizados)
+### 🔹 [Testes Automatizados](Testes-Automatizados)
 Cenários automatizados com resultados obtidos e conclusões.
 
-### 🔹 [Mapeamento de Dados de Teste](Testes/Dados)
+### 🔹 [Mapeamento de Dados de Teste](Testes-Dados)
 Credenciais, payloads e registros utilizados nos testes.
 
-### 🔹 [Defeitos Conhecidos](Testes/Defeitos)
+### 🔹 [Defeitos Conhecidos](Testes-Defeitos)
 Lista de bugs identificados com descrição e camada afetada.
 
 ---
