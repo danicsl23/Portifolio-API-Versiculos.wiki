@@ -16,23 +16,28 @@ Visão geral do épico, user stories e estimativas de esforço.
 Testes organizados por User Story, com condições e resultados esperados:
 
 - **Funcionalidades:**
-  - [US 1 – Obter um versículo aleatório (GET)](#us-1--obter-um-versículo-aleatório-get)
+  - [US 1 – Obter um versículo aleatório (GET)](#us-1--obter-um-versiculo-aleatorio-get)
   - [US 2 – Fazer login (POST)](#us-2--fazer-login-post)
-  - [US 3 – Inserir versículo (POST)](#us-3--inserir-versículo-post)
-  - [US 4 – Editar versículo (PUT)](#us-4--editar-versículo-put)
-  - [US 5 – Excluir versículo (DELETE)](#us-5--excluir-versículo-delete)
-  - [US 6 – Listar versículos (GET)](#us-6--listar-versículos-get)
+  - [US 3 – Inserir versículo (POST)](#us-3--inserir-versiculo-post)
+  - [US 4 – Editar versículo (PUT)](#us-4--editar-versiculo-put)
+  - [US 5 – Excluir versículo (DELETE)](#us-5--excluir-versiculo-delete)
+  - [US 6 – Listar versículos (GET)](#us-6--listar-versiculos-get)
+
+---
 
 ### 🔹 Testes Exploratórios
+
 Missões de teste usando heurísticas VADER, executadas via Postman:
 
 - **Missões:**
-  - [Missão 1 – Aleatoriedade (GET /versiculo)](#missão-1--avaliar-a-aleatoriedade-dos-versículos-retornados-get-versiculo)
-  - [Missão 2 – Autenticação (POST /admin/login)](#missão-2--autenticação-de-administrador-post-adminlogin)
-  - [Missão 3 – Inserção (POST)](#missão-3--inserção-de-versículos-post)
-  - [Missão 4 – Edição (PUT)](#missão-4--edição-de-versículos-put)
-  - [Missão 5 – Exclusão (DELETE)](#missão-5--exclusão-de-versículos-delete)
-  - [Missão 6 – Listagem (GET)](#missão-6--listagem-de-versículos-get)
+  - [Missão 1 – Aleatoriedade (GET /versiculo)](#missao-1--aleatoriedade-get-versiculo)
+  - [Missão 2 – Autenticação (POST /admin/login)](#missao-2--autenticacao-post-adminlogin)
+  - [Missão 3 – Inserção (POST)](#missao-3--insercao-post)
+  - [Missão 4 – Edição (PUT)](#missao-4--edicao-put)
+  - [Missão 5 – Exclusão (DELETE)](#missao-5--exclusao-delete)
+  - [Missão 6 – Listagem (GET)](#missao-6--listagem-get)
+
+---
 
 ### 🔹 [Testes Não-Funcionais](Testes/NaoFuncionais)
 Testes de desempenho, segurança, usabilidade e confiabilidade.
