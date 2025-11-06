@@ -16,8 +16,8 @@ Visão geral do épico, user stories e estimativas de esforço.
 Testes organizados por User Story, com condições e resultados esperados:
 
 - **Funcionalidades:**
-# US 1 – Obter um versículo aleatório (GET)
-## US 2 – Fazer login (POST)
+### US 1 – [Obter um versículo aleatório (GET)](#us-1--obter-um-versiculo-aleatorio-get)
+### US 2 – Fazer login (POST)
 ### US 3 – Inserir versículo (POST)
   - US 4 – Editar versículo (PUT)
   - US 5 – Excluir versículo (DELETE)
