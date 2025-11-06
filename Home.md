@@ -12,30 +12,29 @@ Análise detalhada das funcionalidades, critérios de aceitação e regras de ne
 ### 🔹 [Plano e Estratégia de Testes](PlanoEstrategia)
 Visão geral do épico, user stories e estimativas de esforço.
 
-### 🔹 Casos de Teste por Funcionalidade
+### 🔹 [Casos de Teste por Funcionalidade](Casos-de-Teste)
 Testes organizados por User Story, com condições e resultados esperados:
 
 - **Funcionalidades:**
-  - [US 1 – Obter um versículo aleatório (GET)](#us-1--obter-um-versiculo-aleatorio-get)
-  - [US 2 – Fazer login (POST)](#us-2--fazer-login-post)
-  - [US 3 – Inserir versículo (POST)](#us-3--inserir-versiculo-post)
-  - [US 4 – Editar versículo (PUT)](#us-4--editar-versiculo-put)
-  - [US 5 – Excluir versículo (DELETE)](#us-5--excluir-versiculo-delete)
-  - [US 6 – Listar versículos (GET)](#us-6--listar-versiculos-get)
+  - US 1 – Obter um versículo aleatório (GET)
+  - US 2 – Fazer login (POST)
+  - US 3 – Inserir versículo (POST)
+  - US 4 – Editar versículo (PUT)
+  - US 5 – Excluir versículo (DELETE)
+  - US 6 – Listar versículos (GET)
 
 ---
 
-### 🔹 Testes Exploratórios
-
+### 🔹 [Testes Exploratórios](Testes-Exploratorios)
 Missões de teste usando heurísticas VADER, executadas via Postman:
 
 - **Missões:**
-  - [Missão 1 – Aleatoriedade (GET /versiculo)](#missao-1--aleatoriedade-get-versiculo)
-  - [Missão 2 – Autenticação (POST /admin/login)](#missao-2--autenticacao-post-adminlogin)
-  - [Missão 3 – Inserção (POST)](#missao-3--insercao-post)
-  - [Missão 4 – Edição (PUT)](#missao-4--edicao-put)
-  - [Missão 5 – Exclusão (DELETE)](#missao-5--exclusao-delete)
-  - [Missão 6 – Listagem (GET)](#missao-6--listagem-get)
+  - Missão 1 – Aleatoriedade (GET /versiculo)
+  - Missão 2 – Autenticação (POST /admin/login)
+  - Missão 3 – Inserção (POST)
+  - Missão 4 – Edição (PUT)
+  - Missão 5 – Exclusão (DELETE)
+  - Missão 6 – Listagem (GET)
 
 ---
 
