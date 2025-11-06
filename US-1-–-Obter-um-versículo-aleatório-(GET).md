@@ -1,0 +1,1 @@
+[US 1 – Obter um versículo aleatório (GET)](https://github.com/danicsl23/Portifolio-API-Versiculos/wiki/Casos-de-Teste#us-1--obter-um-versiculo-aleatorio-get)
