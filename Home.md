@@ -12,7 +12,7 @@ Análise detalhada das funcionalidades, critérios de aceitação e regras de ne
 ### 🔹 [Plano e Estratégia de Testes](PlanoEstrategia)
 Visão geral do épico, user stories e estimativas de esforço.
 
-### 🔹 [Casos de Teste por Funcionalidade](Casos-de-Teste)
+### 🔹 [Condições de Teste por Funcionalidade](Casos-de-Teste)
 Testes organizados por User Story, com condições e resultados esperados:
 
 ### 🔹 [Testes Exploratórios](Testes-Exploratorios)
