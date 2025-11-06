@@ -1,4 +1,4 @@
-### [US 1 – Obter um versículo aleatório (GET)](#us-1-obter-um-versiculo-aleatorio-get)
+### [US 1 – Obter um versículo aleatório (GET)](#us-1--obter-um-versiculo-aleatorio-get)
 ### [US 2 – Fazer login (POST)](#us-2--fazer-login-post)
 ### [US 3 – Inserir versículo (POST)](#us-3--inserir-versiculo-post)
 ### [US 4 – Editar versículo (PUT)](#us-4--editar-versiculo-put)
