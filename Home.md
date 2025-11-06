@@ -15,28 +15,8 @@ Visão geral do épico, user stories e estimativas de esforço.
 ### 🔹 [Casos de Teste por Funcionalidade](Casos-de-Teste)
 Testes organizados por User Story, com condições e resultados esperados:
 
-- **Funcionalidades:**
-### US 1 – [Obter um versículo aleatório (GET)](#us-1--obter-um-versiculo-aleatorio-get)
-### US 2 – Fazer login (POST)
-### US 3 – Inserir versículo (POST)
-  - US 4 – Editar versículo (PUT)
-  - US 5 – Excluir versículo (DELETE)
-  - US 6 – Listar versículos (GET)
-
----
-
 ### 🔹 [Testes Exploratórios](Testes-Exploratorios)
 Missões de teste usando heurísticas VADER, executadas via Postman:
-
-- **Missões:**
-  - Missão 1 – Aleatoriedade (GET /versiculo)
-  - Missão 2 – Autenticação (POST /admin/login)
-  - Missão 3 – Inserção (POST)
-  - Missão 4 – Edição (PUT)
-  - Missão 5 – Exclusão (DELETE)
-  - Missão 6 – Listagem (GET)
-
----
 
 ### 🔹 [Testes Não-Funcionais](Testes/NaoFuncionais)
 Testes de desempenho, segurança, usabilidade e confiabilidade.
