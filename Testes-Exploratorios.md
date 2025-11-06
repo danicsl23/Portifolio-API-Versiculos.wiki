@@ -1,0 +1,6 @@
+### [Missão 1 – Aleatoriedade (GET /versiculo)](missao-1--aleatoriedade-get-versiculo)
+### [Missão 2 – Autenticação (POST /admin/login)](missao-2--autenticacao-post-adminlogin)
+### [Missão 3 – Inserção (POST)](missao-3--insercao-post)
+### [Missão 4 – Edição (PUT)](missao-4--edicao-put)
+### [Missão 5 – Exclusão (DELETE)](missao-5--exclusao-delete)
+### [Missão 6 – Listagem (GET)](missao-6--listagem-get)
