@@ -25,12 +25,12 @@ Testes organizados por User Story, com condições e resultados esperados.
 ### 🔹 Testes Exploratórios
 Missões de teste usando heurísticas VADER, executadas via Postman.
 
-- [Missão 1 – Aleatoriedade (GET /versiculo)](#missão-1--avaliar-a-aleatoriedade-dos-versículos-retornados-get-versiculo)
-- [Missão 2 – Autenticação (POST /admin/login)](#missão-2--autenticação-de-administrador-post-adminlogin)
-- [Missão 3 – Inserção (POST)](#missão-3--inserção-de-versículos-post)
-- [Missão 4 – Edição (PUT)](#missão-4--edição-de-versículos-put)
-- [Missão 5 – Exclusão (DELETE)](#missão-5--exclusão-de-versículos-delete)
-- [Missão 6 – Listagem (GET)](#missão-6--listagem-de-versículos-get)
+- [Missão 1 – Avaliar a aleatoriedade dos versículos retornados (GET /versiculo)](#missão-1--avaliar-a-aleatoriedade-dos-versículos-retornados-get-versiculo)
+- [Missão 2 – Autenticação de administrador (POST /admin/login)](#missão-2--autenticação-de-administrador-post-adminlogin)
+- [Missão 3 – Inserção de versículos (POST)](#missão-3--inserção-de-versículos-post)
+- [Missão 4 – Edição de versículos (PUT)](#missão-4--edição-de-versículos-put)
+- [Missão 5 – Exclusão de versículos (DELETE)](#missão-5--exclusão-de-versículos-delete)
+- [Missão 6 – Listagem de versículos (GET)](#missão-6--listagem-de-versículos-get)
 
 ### 🔹 [Testes Não-Funcionais](Testes/NaoFuncionais)
 Testes de desempenho, segurança, usabilidade e confiabilidade.
