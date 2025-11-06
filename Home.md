@@ -37,3 +37,8 @@ Lista de bugs identificados com descrição e camada afetada.
 - [ISO/IEC/IEEE 29119](https://www.iso.org/standard/45194.html)
 - [Postman](https://www.postman.com/)
 - [Swagger](https://swagger.io/)
+- [K6 Grafana](https://grafana.com/docs/k6/latest/)
+- [Supertes]{https://www.npmjs.com/package/supertest)
+- [mochawesome](https://www.npmjs.com/package/mochawesome)
+- [chai](https://www.chaijs.com/)
+ 
